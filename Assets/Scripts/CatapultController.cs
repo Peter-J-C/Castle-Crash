@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
@@ -5,7 +6,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 public class CatapultController : MonoBehaviour
 {
-    [Header("Interaction")]
+    [Header("Arm Interaction")]
     [SerializeField] private XRBaseInteractable armInteractable;
 
     [Header("Catapult References")]
@@ -19,21 +20,25 @@ public class CatapultController : MonoBehaviour
     [SerializeField] private float returnSpeed = 180f;
 
     [Header("Firing")]
-    [SerializeField] private float launchSpeed = 12f;
-    [SerializeField] private float firingThreshold = 15f;
+    [SerializeField] private float minimumLaunchForce = 1f;
+    [SerializeField] private float launchSpeed = 4f;
+    [SerializeField] private float firingThreshold = 2f;
 
     private Transform grabbingHand;
+
     private Quaternion grabStartRotation;
     private Quaternion restRotation;
 
+    private Vector3 previousHandVector;
+
     private float currentPullAngle;
+    private float shotPullAngle;
+
+    private float rotationDirection = 1f;
 
     private bool isGrabbed;
     private bool firedThisPull;
     private bool shouldFire;
-
-    private Vector3 previousHandVector;
-    private float rotationDirection = 1f;
 
     private void Awake()
     {
@@ -59,6 +64,8 @@ public class CatapultController : MonoBehaviour
         }
     }
 
+    // ARM GRABBING
+
     private void OnGrab(SelectEnterEventArgs args)
     {
         grabbingHand = args.interactorObject.transform;
@@ -69,7 +76,9 @@ public class CatapultController : MonoBehaviour
         Vector3 handPosition =
             transform.InverseTransformPoint(grabbingHand.position);
 
-        Vector3 handVector = handPosition - catapultArm.localPosition;
+        Vector3 handVector =
+            handPosition - catapultArm.localPosition;
+
         handVector.z = 0f;
 
         if (handVector.sqrMagnitude < 0.0001f)
@@ -78,7 +87,9 @@ public class CatapultController : MonoBehaviour
         previousHandVector = handVector.normalized;
 
         grabStartRotation = catapultArm.localRotation;
+
         currentPullAngle = 0f;
+        shotPullAngle = 0f;
 
         isGrabbed = true;
         firedThisPull = false;
@@ -93,20 +104,10 @@ public class CatapultController : MonoBehaviour
         isGrabbed = false;
         grabbingHand = null;
 
+        // Remember how far the player pulled the arm.
+        shotPullAngle = currentPullAngle;
+
         shouldFire = currentPullAngle >= firingThreshold;
-    }
-
-    private void Update()
-    {
-        if (isGrabbed)
-        {
-            if (grabbingHand != null)
-                UpdateArm();
-
-            return;
-        }
-
-        ReturnArm();
     }
 
     private void UpdateArm()
@@ -136,15 +137,21 @@ public class CatapultController : MonoBehaviour
         previousHandVector = currentHandVector;
 
         currentPullAngle = Mathf.Clamp(
-            currentPullAngle + angleChange * rotationDirection * pullMultiplier,
+            currentPullAngle +
+            angleChange * rotationDirection * pullMultiplier,
             0f,
             maximumPullAngle
         );
 
         catapultArm.localRotation =
             grabStartRotation *
-            Quaternion.AngleAxis(currentPullAngle, Vector3.forward);
+            Quaternion.AngleAxis(
+                currentPullAngle,
+                Vector3.forward
+            );
     }
+
+    // ARM RETURN
 
     private void ReturnArm()
     {
@@ -161,9 +168,12 @@ public class CatapultController : MonoBehaviour
 
         catapultArm.localRotation =
             restRotation *
-            Quaternion.AngleAxis(currentPullAngle, Vector3.forward);
+            Quaternion.AngleAxis(
+                currentPullAngle,
+                Vector3.forward
+            );
 
-        // Fire when the returning arm crosses the firing threshold.
+        // Fire when the returning arm crosses the threshold.
         if (shouldFire &&
             previousAngle >= firingThreshold &&
             currentPullAngle < firingThreshold)
@@ -180,13 +190,27 @@ public class CatapultController : MonoBehaviour
         }
     }
 
-    private System.Collections.IEnumerator ReenableSocket()
+    // MAIN UPDATE
+
+    private void Update()
+    {
+        if (isGrabbed)
+            UpdateArm();
+        else
+            ReturnArm();
+    }
+
+    // SOCKET RE-ENABLE
+
+    private IEnumerator ReenableSocket()
     {
         yield return new WaitForSeconds(0.5f);
 
         if (projectileSocket != null)
             projectileSocket.enabled = true;
     }
+
+    // PROJECTILE FIRING
 
     private void Fire()
     {
@@ -195,21 +219,26 @@ public class CatapultController : MonoBehaviour
 
         firedThisPull = true;
 
-        if (projectileSocket == null || !projectileSocket.hasSelection)
+        if (projectileSocket == null ||
+            !projectileSocket.hasSelection)
         {
             if (GameManager.Instance != null)
-                GameManager.Instance.SetMessage("Load a cannonball first!");
+                GameManager.Instance.SetMessage(
+                    "Load a cannonball first!"
+                );
 
             return;
         }
 
         XRGrabInteractable selected =
-            projectileSocket.firstInteractableSelected as XRGrabInteractable;
+            projectileSocket.firstInteractableSelected
+            as XRGrabInteractable;
 
         if (selected == null)
             return;
 
-        Projectile projectile = selected.GetComponent<Projectile>();
+        Projectile projectile =
+            selected.GetComponent<Projectile>();
 
         if (projectile == null)
             return;
@@ -220,37 +249,56 @@ public class CatapultController : MonoBehaviour
         if (manager == null)
             return;
 
-        // Release the projectile BEFORE disabling the socket.
+        // Release the cannonball from the socket first.
         manager.SelectExit(
             (IXRSelectInteractor)projectileSocket,
             (IXRSelectInteractable)selected
         );
 
-        // Prevent the socket from grabbing the projectile again.
+        // Prevent the socket from immediately grabbing it again.
         projectileSocket.enabled = false;
 
-        // Ensure the projectile is no longer parented to the socket.
         projectile.transform.SetParent(null, true);
 
         Vector3 direction = launchDirection != null
             ? launchDirection.forward
             : catapultArm.forward;
 
-        // Launch the projectile using its own physics script.
-        projectile.Launch(direction.normalized * launchSpeed);
+        // Calculate launch strength from pull distance.
+        float pullStrength = Mathf.InverseLerp(
+            firingThreshold,
+            maximumPullAngle,
+            shotPullAngle
+        );
 
-        // Allow the projectile time to leave the socket area.
+        float shotForce = Mathf.Lerp(
+            minimumLaunchForce,
+            launchSpeed,
+            pullStrength
+        );
+
+        projectile.Launch(
+            direction.normalized,
+            shotForce
+        );
+
         StartCoroutine(ReenableSocket());
 
         if (GameManager.Instance != null)
             GameManager.Instance.SetMessage("Nice shot!");
     }
 
+    // RESET
+
     public void ResetCatapult()
     {
         isGrabbed = false;
+
         grabbingHand = null;
+
         currentPullAngle = 0f;
+        shotPullAngle = 0f;
+
         firedThisPull = false;
         shouldFire = false;
 
@@ -261,5 +309,7 @@ public class CatapultController : MonoBehaviour
             projectileSocket.enabled = true;
     }
 }
+
+
 
 

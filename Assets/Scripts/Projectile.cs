@@ -15,16 +15,22 @@ public class Projectile : MonoBehaviour
         startRotation = transform.rotation;
     }
 
-    public void Launch(Vector3 velocity)
+    public void Launch(Vector3 direction, float force)
     {
-        if (launched) return;
-        if (GameManager.Instance != null && !GameManager.Instance.TryUseAmmo()) return;
+        if (launched)
+            return;
+
+        if (GameManager.Instance != null &&
+            !GameManager.Instance.TryUseAmmo())
+            return;
+
         launched = true;
+
         body.isKinematic = false;
-        body.linearVelocity = velocity;
-        body.angularVelocity = Random.insideUnitSphere * 4f;
-        if (GameManager.Instance != null) GameManager.Instance.SetMessage("Nice shot!");
-        StartCoroutine(CheckLaunch());
+        body.linearVelocity = Vector3.zero;
+        body.angularVelocity = Vector3.zero;
+
+        body.AddForce(direction.normalized * force, ForceMode.Impulse);
     }
     
     private System.Collections.IEnumerator CheckLaunch()

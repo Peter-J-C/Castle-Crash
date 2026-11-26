@@ -1,16 +1,29 @@
+[UnityConnectServicesConfig] Local config successfully read: "/usr/share/unity3d/config/services-config.json"
+[UnityConnectServicesConfig] Service configuration:
+    "servicesConfigBaseUrl": "",
+    "disableServicesWindow": false,
+    "disableUserLogin": false,
+    "entitlementCacheTimeoutInSeconds": 60,
+    "clientConnectTimeoutSec": 60,
+    "clientHandshakeTimeoutSec": 30,
+    "clientResolveEntitlementsTimeoutSec": 30,
+    "clientUpdateLicenseTimeoutSec": 30,
+    "licensingServiceBaseUrl": "",
+    "enableProxyAutoconfig": "false"
+
 Unity Editor version:    6000.3.29f1 (96d2fe17529c)
 Branch:                  6000.3/staging
 Build type:              Release
 Batch mode:              YES
 System name:             Linux
-Distro version:          #1 SMP PREEMPT_DYNAMIC Fri, 13 Nov 2026 19:45:18 +0000
-Kernel version:          7.3.4-1-cachyos
+Distro version:          #1 SMP PREEMPT_DYNAMIC Fri, 23 Oct 2026 15:03:58 +0000
+Kernel version:          7.3.0-4-cachyos
 Architecture:            x86_64
 Window Protocol:         Wayland (XWayland)
-Available memory:        15894 MB
-Date:                    2026-11-25T23:55:15Z
+Available memory:        15233 MB
+Date:                    2026-11-26T12:04:07Z
 Selected window backend: (null) 
-Desktop is 3840 x 1080 @ 60 Hz
+Desktop is 1920 x 1080 @ 60 Hz
 Initialize udev device monitor.
 
 COMMAND LINE ARGUMENTS:
@@ -21,33 +34,33 @@ Unity
 -name
 AssetImportWorker0
 -projectPath
-/home/peterc/VR Room Project
+/home/peterc/VR_Room_Project
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-38489
+43529
 -parentPid
-115777
+77747
 -analyticsCloudUserId
-1375444861923
+1375336691717
 -analyticsLocalProjectId
 ea3eab795403249a0a31ef57a6948c02
 -editorAnalyticsEnabled
 1
 -cbmEditorLicense
-863a73e4117ee5812be28d8b33cbc642f3121cb1
+8b5ad1192541ea3ac329f53d332d4ebc0afe4944
 -cbmMachineId
-lC7a6hyeQizaVqiAU9L3mXwAlUE=
+5EqOJkGG5pnea9iJuEL1F6t+tOc=
 -licensingIpc
 LicenseClient-peterc
 -job-worker-count
-5
+7
 -background-job-worker-count
 8
 -gc-helper-count
 1
-Successfully changed project path to: /home/peterc/VR Room Project
-/home/peterc/VR Room Project
+Successfully changed project path to: /home/peterc/VR_Room_Project
+/home/peterc/VR_Room_Project
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-allocator-temp-initial-block-size-main=262144"
     "memorysetup-allocator-temp-initial-block-size-worker=262144"
@@ -84,13 +97,13 @@ Successfully changed project path to: /home/peterc/VR Room Project
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [139805503908992]  Target information:
+Player connection [140145116470400]  Target information:
 
-Player connection [139805503908992]  * "[IP] 192.168.0.226 [Port] 0 [Flags] 2 [Guid] 1222516859 [EditorId] 1222516859 [Version] 1048832 [Id] LinuxEditor(16,192.168.0.226) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140145116470400]  * "[IP] 10.128.102.116 [Port] 0 [Flags] 2 [Guid] 1628886386 [EditorId] 1628886386 [Version] 1048832 [Id] LinuxEditor(16,10.128.102.116) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [139805503908992] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [139805503908992] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 5
+Player connection [140145116470400] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140145116470400] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -101,11 +114,11 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 73.85 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 15.04 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.29f1 (96d2fe17529c)
 [Subsystems] Discovering subsystems at path /home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path /home/peterc/VR Room Project/Assets
+[Subsystems] Discovering subsystems at path /home/peterc/VR_Room_Project/Assets
 [Subsystems] No descriptors matched for  examples in Assets/LinuxXR/UnitySubsystemsManifest.json.
 [Subsystems] 1 'inputs' descriptors matched in Assets/LinuxXR/UnitySubsystemsManifest.json
 [Subsystems] 1 'displays' descriptors matched in Assets/LinuxXR/UnitySubsystemsManifest.json
@@ -117,13 +130,15 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
 [vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
 [vulkan] Loaded instance function vkEnumerateInstanceVersion
-[Vulkan init] extensions: count=25
+[Vulkan init] extensions: count=27
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
@@ -147,15 +162,18 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkGetPhysicalDeviceProperties
 [vulkan] Loaded instance function vkEnumeratePhysicalDevices
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x559036562ae0 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2504
+[Vulkan init] Physical Device 0x5562c2f56f60 [0]: "AMD Radeon 680M (RADV REMBRANDT)" deviceType=1 vendorID=1002 deviceID=1681
+[Vulkan init] Physical Device 0x5562c2f3f190 [1]: "NVIDIA GeForce RTX 3050 Laptop GPU" deviceType=2 vendorID=10de deviceID=25a2
 Vulkan detection: 2
-[Vulkan init] extensions: count=25
+[Vulkan init] extensions: count=27
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
@@ -237,10 +255,11 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
 [vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x55903650f980 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2504
-[Vulkan init] Selected physical device 0x55903650f980
+[Vulkan init] Physical Device 0x5562c29d0d20 [0]: "AMD Radeon 680M (RADV REMBRANDT)" deviceType=1 vendorID=1002 deviceID=1681
+[Vulkan init] Physical Device 0x5562c299b610 [1]: "NVIDIA GeForce RTX 3050 Laptop GPU" deviceType=2 vendorID=10de deviceID=25a2
+[Vulkan init] Selected physical device 0x5562c299b610
 [Vulkan init] Graphics queue count=1
-[Vulkan init] extensions: count=290
+[Vulkan init] extensions: count=288
 [Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
@@ -252,7 +271,6 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
-[Vulkan init] extensions: name=VK_EXT_cooperative_matrix_maintenance1 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_custom_resolve [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
@@ -267,6 +285,7 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_device_fault [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_device_generated_commands [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_discard_rectangles [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
@@ -374,7 +393,6 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
-[Vulkan init] extensions: name=VK_KHR_extended_flags [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
@@ -463,7 +481,6 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_KHR_video_decode_h265 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_decode_queue [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_decode_vp9 [enabled=0, external=0]
-[Vulkan init] extensions: name=VK_KHR_video_encode_feedback2 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_h264 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_h265 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_intra_refresh [enabled=0, external=0]
@@ -675,47 +692,23 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
 [vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
 [vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
-Vulkan API version 1.1.0 (1.4.357 supported by driver, 1.1.0 requested)
+Vulkan API version 1.1.0 (1.4.351 supported by driver, 1.1.0 requested)
 Vulkan vendor=[NVIDIA] id=[10de]
-Vulkan renderer=[NVIDIA GeForce RTX 3060] id=[2504]
+Vulkan renderer=[NVIDIA GeForce RTX 3050 Laptop GPU] id=[25a2]
 Vulkan device type 2
-Vulkan driverversion=[620.280.384 (0x9b118180)] uint=[-1693351552]
-Vulkan driverLibraryString=[NVIDIA (4), 620.70.06]
-Vulkan PSO: Cache data successfully loaded [size=1144720,path=/tmp/Unity/Modern Room/vulkan_pso_cache.bin]
+Vulkan driverversion=[615.312.512 (0x99d38200)] uint=[-1714191872]
+Vulkan driverLibraryString=[NVIDIA (4), 615.78.08]
+Vulkan PSO: Cache data successfully loaded [size=1232449,path=/tmp/Unity/Modern Room/vulkan_pso_cache.bin]
 Initialize mono
 Mono path[0] = '/home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/Managed'
 Mono path[1] = '/home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56408
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56545
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-[Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-peterc" at "2026-11-25T23:55:17.1243Z"
-[SignatureVerifier] Application signature verification not supported on this platform.
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.19.0+4cc3dda
-  Session Id:              af5455892a9e45cf87edfc0972b16220
-  Correlation Id:          26381cba1cc933fa43678d1d87bfbdf4
-  External correlation Id: 509994486197236938
-  Machine Id:              lC7a6hyeQizaVqiAU9L3mXwAlUE=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-peterc" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-peterc-notifications" at "2026-11-25T23:55:17.126003Z"
-[Licensing::Module] The re-connection attempt was successful.
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: SC-3TCT-V888-S7YZ-FSX2-XXXX
-  Product: Unity Pro
-  Type: ULF
-  Expiration: 2027-09-16T08:32:58Z
-[Licensing::Module] License group:
-  Id: 1375988240397-kingnallio-UnityProStuXXXX
-  Product: Unity Student
-  Type: Assigned
-  Expiration: 2027-09-10T08:32:58Z
-Register platform support module: /home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: /home/peterc/Unity/Hub/Editor/6000.3.29f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0.005286 seconds.
-- Loaded All Assemblies, in  0.477 seconds
+Registered in 0.001440 seconds.
+- Loaded All Assemblies, in  0.269 seconds
 Native extension for LinuxStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -727,7 +720,6 @@ Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Native extension for Android target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -736,56 +728,75 @@ Native extension for Android target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.544 seconds
-Domain Reload Profiling: 1021ms
-	BeginReloadAssembly (178ms)
+- Finished resetting the current domain, in  0.343 seconds
+Domain Reload Profiling: 612ms
+	BeginReloadAssembly (58ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (66ms)
-	LoadAllAssembliesAndSetupDomain (172ms)
-		LoadAssemblies (179ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (131ms)
+		LoadAssemblies (57ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (167ms)
-			TypeCache.Refresh (165ms)
-				TypeCache.ScanAssembly (147ms)
+		AnalyzeDomain (129ms)
+			TypeCache.Refresh (128ms)
+				TypeCache.ScanAssembly (117ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (545ms)
+	FinalizeReload (343ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (489ms)
+		SetupLoadedEditorAssemblies (301ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (107ms)
-			SetLoadedEditorAssemblies (7ms)
-			BeforeProcessingInitializeOnLoad (125ms)
-			ProcessInitializeOnLoadAttributes (173ms)
-			ProcessInitializeOnLoadMethodAttributes (76ms)
+			InitializePlatformSupportModulesInManaged (71ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (67ms)
+			ProcessInitializeOnLoadAttributes (117ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-peterc" at "2026-11-26T12:04:09.394559Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-peterc"
+[Licensing::IpcConnector] LicenseClient-peterc channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-peterc-1.19.0" at "2026-11-26T12:04:09.395802Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              15a0931b2aba445ab26bc4d027c5ae65
+  Correlation Id:          1db09689105bc7f09007f9446888632a
+  External correlation Id: 3029407833530394402
+  Machine Id:              5EqOJkGG5pnea9iJuEL1F6t+tOc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-peterc-1.19.0" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-peterc-1.19.0-notifications" at "2026-11-26T12:04:09.396316Z"
+[Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: SC-3TCT-V888-S7YZ-FSX2-XXXX
-  Product: Unity Pro
+  Id: F4-3EKF-WNJ3-VJUG-R337-XXXX
+  Product: Unity Personal
   Type: ULF
-  Expiration: 2027-09-16T08:32:58Z
+  Expiration: Unlimited
 [Licensing::Module] License group:
-  Id: 1375988240397-kingnallio-UnityProStuXXXX
-  Product: Unity Student
+  Id: 1375336691717-UnityPersXXXX
+  Product: Unity Personal
   Type: Assigned
-  Expiration: 2027-09-10T08:32:58Z
+  Expiration: Unlimited
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.878 seconds
-Refreshing native plugins compatible for Editor in 5.54 ms, found 2 plugins.
+- Loaded All Assemblies, in  0.512 seconds
+Refreshing native plugins compatible for Editor in 2.42 ms, found 2 plugins.
 Native extension for LinuxStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -796,10 +807,10 @@ Native extension for LinuxStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Native extension for Android target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.68 ms, found 2 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -815,309 +826,53 @@ Mono: successfully reloaded assembly
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-- Finished resetting the current domain, in  1.049 seconds
-Domain Reload Profiling: 1921ms
-	BeginReloadAssembly (149ms)
+- Finished resetting the current domain, in  0.778 seconds
+Domain Reload Profiling: 1287ms
+	BeginReloadAssembly (91ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (5ms)
+		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (30ms)
-	RebuildCommonClasses (33ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (31ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (34ms)
-	LoadAllAssembliesAndSetupDomain (649ms)
-		LoadAssemblies (482ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (350ms)
+		LoadAssemblies (178ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (248ms)
-			TypeCache.Refresh (180ms)
-				TypeCache.ScanAssembly (154ms)
+		AnalyzeDomain (208ms)
+			TypeCache.Refresh (144ms)
+				TypeCache.ScanAssembly (128ms)
 			BuildScriptInfoCaches (55ms)
 			ResolveRequiredComponents (7ms)
-	FinalizeReload (1049ms)
+	FinalizeReload (778ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (824ms)
+		SetupLoadedEditorAssemblies (629ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (203ms)
-			ProcessInitializeOnLoadAttributes (412ms)
-			ProcessInitializeOnLoadMethodAttributes (172ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (326ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
 			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (2ms)
-AutoLocale: current locale expects 'C' but got 'en_IE.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.05 seconds
-Refreshing native plugins compatible for Editor in 3.47 ms, found 2 plugins.
+AutoLocale: current locale expects 'C' but got 'en_IE.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Curl error 3: URL rejected: Error
 Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6683 unused Assets / (5.7 MB). Loaded Objects now: 7536.
-Memory consumption went from 178.3 MB to 172.6 MB.
-Total: 18.031783 ms (FindLiveObjects: 0.935956 ms CreateObjectMapping: 1.317361 ms MarkObjects: 9.155774 ms  DeleteObjects: 6.621761 ms)
+Unloading 6731 unused Assets / (4.2 MB). Loaded Objects now: 7584.
+Memory consumption went from 180.8 MB to 176.6 MB.
+Total: 11.652834 ms (FindLiveObjects: 0.872796 ms CreateObjectMapping: 0.749045 ms MarkObjects: 7.362788 ms  DeleteObjects: 2.667413 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 40802.506680 seconds.
-  path: Assets/Scripts/CatapultController.cs
-  artifactKey: Guid(a988eaff18db7c021a02a3c90ef612f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/CatapultController.cs using Guid(a988eaff18db7c021a02a3c90ef612f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07435c2a50261461442c24f533f0ca26') in 0.080044212 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 5.14 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6676 unused Assets / (4.7 MB). Loaded Objects now: 7563.
-Memory consumption went from 177.6 MB to 172.8 MB.
-Total: 30.708611 ms (FindLiveObjects: 3.341027 ms CreateObjectMapping: 2.745881 ms MarkObjects: 20.256506 ms  DeleteObjects: 4.363104 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 74.289473 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/TestEvent.cs
-  artifactKey: Guid(f9413c47b3a14a64e8810ce76d1a6032) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/TestEvent.cs using Guid(f9413c47b3a14a64e8810ce76d1a6032) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b1f2ecd119a6d73fdef2b81d5a77916d') in 0.003980677 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.080688 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/EditorPluginInterop.cs
-  artifactKey: Guid(f9bd02a3a916be64c9b47b1305149423) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/EditorPluginInterop.cs using Guid(f9bd02a3a916be64c9b47b1305149423) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'adb3ef5d4de7989131a4b67ee86f06d0') in 0.00399841 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IAssemblyNameProvider.cs
-  artifactKey: Guid(5eea837708474d7e9c1cb4b2eca0213f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IAssemblyNameProvider.cs using Guid(5eea837708474d7e9c1cb4b2eca0213f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6999e29d31d35b956067f394f91272bf') in 0.003073665 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/JetBrains.Rider.PathLocator.dll
-  artifactKey: Guid(ea3ec41b33345cd4f9298a51abdaa198) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/JetBrains.Rider.PathLocator.dll using Guid(ea3ec41b33345cd4f9298a51abdaa198) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce58bb52798b70dd94204891f0e8a215') in 0.026535984 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/AssemblyLoading.cs
-  artifactKey: Guid(e2e075b1efbe4c24aa190c8aafbc6a15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/AssemblyLoading.cs using Guid(e2e075b1efbe4c24aa190c8aafbc6a15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c37eca7a46abac9e2d1f203cccbb88ce') in 0.003153295 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/LogFileOpener.cs
-  artifactKey: Guid(aeb8068359664ab5a8d6420381f87510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/LogFileOpener.cs using Guid(aeb8068359664ab5a8d6420381f87510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af603c374777bfc98ce99908005638ce') in 0.002934905 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/CallbackData.cs
-  artifactKey: Guid(010246a07de7cb34185a2a7b1c1fad59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/CallbackData.cs using Guid(010246a07de7cb34185a2a7b1c1fad59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f33f333b8bb6417d66ed780d6f373e5c') in 0.003008854 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/UnityVersionUtils.cs
-  artifactKey: Guid(22608619ec9a4b1db7417e80c3123098) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/UnityVersionUtils.cs using Guid(22608619ec9a4b1db7417e80c3123098) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1cc45b2327781b5afd7a14a53bf4cc4b') in 0.002805463 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration
-  artifactKey: Guid(313cbe17019f1934397f91069831062c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration using Guid(313cbe17019f1934397f91069831062c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '46d0eab18da1470c7828f8967e7b47ef') in 0.002142228 seconds
+  Time since last request: 8178.951796 seconds.
+  path: Assets/Scenes/CastleCrash.unity
+  artifactKey: Guid(9ad592115266e6893a6983cb8eb137cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/CastleCrash.unity using Guid(9ad592115266e6893a6983cb8eb137cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '56a903580bda93f89baa2dd840e76d66') in 0.048158517 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Packages/com.unity.ide.rider/LICENSE.md
-  artifactKey: Guid(5598b14661b5f4c43bed757f34b6d172) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/LICENSE.md using Guid(5598b14661b5f4c43bed757f34b6d172) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd0594af439de44f55c7c3f92e0f1cba7') in 0.003597097 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IFileIO.cs
-  artifactKey: Guid(1bdab5b8331b4506bf4eae379235c053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IFileIO.cs using Guid(1bdab5b8331b4506bf4eae379235c053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e6c67f94f9e192b84f4047075d6208df') in 0.004294606 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting
-  artifactKey: Guid(a52391bc44c477f40a547ed4ef3b9560) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/UnitTesting using Guid(a52391bc44c477f40a547ed4ef3b9560) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e92d27594624b0d1d71c0cfa13da5e5e') in 0.002982324 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGeneration.cs
-  artifactKey: Guid(7078f19173ceac84fb9e29b9f6175201) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGeneration.cs using Guid(7078f19173ceac84fb9e29b9f6175201) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60791698aa5dc97be938bc1ff90848b4') in 0.003317223 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/SyncTestRunEventsHandler.cs
-  artifactKey: Guid(48483563a64de3a4e8690122762055f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/SyncTestRunEventsHandler.cs using Guid(48483563a64de3a4e8690122762055f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fa8693865b21522a601711d7af0b16fe') in 0.002890282 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor
-  artifactKey: Guid(1b393f6b29a9ee84c803af1ab4944b71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor using Guid(1b393f6b29a9ee84c803af1ab4944b71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d713dad1844834d1ada6ef815adbb98') in 0.002284816 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/PostProcessors
-  artifactKey: Guid(aa290bd9a165a0543a4bf85ac73914bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/PostProcessors using Guid(aa290bd9a165a0543a4bf85ac73914bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ba7c22c51c0a475a2a7984305caa6824') in 0.002603804 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/LoggingLevel.cs
-  artifactKey: Guid(71bb46b59a9a7a346bbab1e185c723df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/LoggingLevel.cs using Guid(71bb46b59a9a7a346bbab1e185c723df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15a4b799f2669337ec203c4b7a093f26') in 0.002951978 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/RiderMenu.cs
-  artifactKey: Guid(a8860c53ca4073d4f92c403e709c12ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/RiderMenu.cs using Guid(a8860c53ca4073d4f92c403e709c12ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f7d44e8d5166f5ff6968e4dccda6b36') in 0.002754987 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/LibcNativeInterop.cs
-  artifactKey: Guid(071c17858dc6c47ada7b2a1f1ded5402) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/LibcNativeInterop.cs using Guid(071c17858dc6c47ada7b2a1f1ded5402) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1895e2d2d9b11e9f6690d5855303c1fa') in 0.002978647 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/FileIOProvider.cs
-  artifactKey: Guid(a6ba838b1348d5e46a7eaacd1646c1d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/FileIOProvider.cs using Guid(a6ba838b1348d5e46a7eaacd1646c1d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5ea0c9e46ac4c6162467e82d0ead15f0') in 0.003936403 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Packages/com.unity.ide.rider/CHANGELOG.md
-  artifactKey: Guid(8645aa9c3c74fb34ba9499e14fb332b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/CHANGELOG.md using Guid(8645aa9c3c74fb34ba9499e14fb332b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '018f2744c60e5c4873ee243a20b39e31') in 0.003214189 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/PackageManagerTracker.cs
-  artifactKey: Guid(32e50e97779a4753a461190076119a99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/PackageManagerTracker.cs using Guid(32e50e97779a4753a461190076119a99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c406de10212d6e73e2b7a3e5918ba103') in 0.003393485 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/RiderPathUtil.cs
-  artifactKey: Guid(4d34a9510a5b9d21381c93e73867a193) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/RiderPathUtil.cs using Guid(4d34a9510a5b9d21381c93e73867a193) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e417e3c16922e8b94e1ed4271948476f') in 0.003388857 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IGenerator.cs
-  artifactKey: Guid(39cb9ab8a3b2452cbf58ffbea841d203) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IGenerator.cs using Guid(39cb9ab8a3b2452cbf58ffbea841d203) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fbdf34abf4fa24628e14977df6923119') in 0.003223557 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/AssemblyNameProvider.cs
-  artifactKey: Guid(56c8c6e437b14f8e9a91e9832c11bc1a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/AssemblyNameProvider.cs using Guid(56c8c6e437b14f8e9a91e9832c11bc1a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b59053c7bd66924923f9aa5234fcf86b') in 0.005281466 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/Util/StringBuilderExtensions.cs
-  artifactKey: Guid(302b1bdfb7a645db994491799832912b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/Util/StringBuilderExtensions.cs using Guid(302b1bdfb7a645db994491799832912b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b55bc82cc016e485d2f2014539b4e38e') in 0.005565219 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/com.unity.ide.rider.asmdef
-  artifactKey: Guid(d528c8c98d269ca44a06cd9624a03945) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/com.unity.ide.rider.asmdef using Guid(d528c8c98d269ca44a06cd9624a03945) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf13ba6c162b3d71e6e72c071d2e3cad') in 0.006688636 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/RiderStyles.cs
-  artifactKey: Guid(56f347f155204ffebacb6ed6f4a4e65f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/RiderStyles.cs using Guid(56f347f155204ffebacb6ed6f4a4e65f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d03364e3949652297896d739457191e') in 0.002731985 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGenerationFlag.cs
-  artifactKey: Guid(78af99d0156944f293b020b49a6830c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGenerationFlag.cs using Guid(78af99d0156944f293b020b49a6830c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '76976862abf63538524f1f2364c62ebf') in 0.003239416 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/LastWriteTracker.cs
-  artifactKey: Guid(7019e230344c48d4b81602e2e978e5de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/LastWriteTracker.cs using Guid(7019e230344c48d4b81602e2e978e5de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b015ec07c7e6d2709e46fbddab0bce1') in 0.003126915 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-
-SDL leaked 2 allocations
-Vulkan PSO: Pipeline cache has not changed skipping save handle[35eb4fe0]
