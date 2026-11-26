@@ -1086,3 +1086,11 @@ Memory consumption went from 239.0 MB to 231.6 MB.
 Total: 12.597345 ms (FindLiveObjects: 0.607730 ms CreateObjectMapping: 0.300694 ms MarkObjects: 7.834913 ms  DeleteObjects: 3.852966 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 426.199313 seconds.
+  path: Assets/Videos/VideoMaterial.mat
+  artifactKey: Guid(2badae06697a9c5c4872bda2e3ac7663) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Videos/VideoMaterial.mat using Guid(2badae06697a9c5c4872bda2e3ac7663) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00bce3806175de73b5fb8a51ff4e7457') in 0.305718476 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
