@@ -9,7 +9,7 @@ onBoardingDoNotAskAgain = true
 showPackageIndexes = false
 showStatusBar = false
 scopes = {
-	"picker_window_position_offset.00000000" = "-608;190;1061;550"
+	"picker_window_position_offset.00000000" = "-385;90;383;896"
 	"picker_visibility_flags.00000000" = "0"
 	"picker_item_size.00000000" = "32"
 	"picker_inspector.00000000" = "0"
@@ -69,9 +69,10 @@ providers = {
 objectSelectors = {
 }
 recentSearches = [
-	"XRI Left Loc"
-	"XRI LEfyt"
-	"right "
+	"positi"
+	"p"
+	"right haa"
+	"xri right h"
 ]
 searchItemFavorites = [
 ]
